@@ -64,7 +64,6 @@ export const JOBS = [
     org: "Xpert Digital · Karachi",
     when: "Nov 2025 — Present",
     current: true,
-    client: { flag: "🇱🇹", name: "Artea Bank, Lithuania", note: "European digital banking implementation on the Temenos ecosystem" },
     points: [
       "Build and maintain Core Java backend services that power digital and core banking features on Temenos Fabric, Transact (T24) and Infinity.",
       "Design and expose RESTful APIs that connect Temenos Fabric with internal services and external banking systems.",
