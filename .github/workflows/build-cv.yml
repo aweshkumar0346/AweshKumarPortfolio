@@ -1,0 +1,42 @@
+# Builds the CV from cv/main.tex and saves it as public/Awesh_Kumar_Resume.pdf.
+# Runs when a file in cv/ is pushed to main, or by hand from the Actions tab.
+name: Build CV
+
+on:
+  push:
+    branches: [main]
+    paths: ["cv/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-cv
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Compile LaTeX
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: cv
+          root_file: main.tex
+
+      # Only reached if the LaTeX compiled, so a mistake never replaces the live CV
+      - name: Save the PDF to the site
+        run: |
+          test -s cv/main.pdf
+          cp cv/main.pdf public/Awesh_Kumar_Resume.pdf
+          git config user.name "$(git log -1 --format=%an)"
+          git config user.email "$(git log -1 --format=%ae)"
+          git add public/Awesh_Kumar_Resume.pdf
+          git diff --cached --quiet && exit 0
+          git commit -m "Update CV PDF"
+          git pull --rebase origin main
+          git push origin HEAD:main

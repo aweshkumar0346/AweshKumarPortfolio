@@ -1,0 +1,260 @@
+%-------------------------
+% Resume in Latex
+% Author : Awesh
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+ \usepackage[sfdefault]{FiraSans}
+ \usepackage[sfdefault]{roboto}
+ \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+ \titlespacing{\section}{0pt}{10pt}{10pt}
+
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    {\Huge \scshape Awesh Kumar} \\ \vspace{1pt}
+    Software Engineer\\ \vspace{5pt}
+    \small \raisebox{-0.1\height}\faPhone\ +92-370-1684085 ~ \href{mailto:aweshkumar0346@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{aweshkumar0346@gmail.com}} \\ \vspace{3pt}
+    \href{https://www.linkedin.com/in/awesh-kumar-05169424b}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/awesh-kumar-05169424b}}  ~
+    \href{https://github.com/aweshkumar0346}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/aweshkumar0346}}
+    \vspace{-3pt}
+\end{center}
+
+
+%-----------SUMMARY-----------
+\section{Objective}
+\small{
+Software Engineer with hands-on experience in backend and full-stack development, focused on building secure, scalable, and high-performance applications using Java, Spring Boot, RESTful APIs, and modern web technologies. Experienced in developing enterprise-grade banking and financial solutions, including core banking integrations and database-driven systems, serving clients across MENA and European markets. Strong foundation in microservices, OOP, and system design, with a passion for writing clean, maintainable code and delivering reliable digital solutions.
+}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {National University of Computer and Emerging Sciences - FAST}{Karachi, Pakistan}
+      {Bachelor of Science in Computer Science}{Sep 2021 -- June 2025}
+      \resumeItemListStart
+        \resumeItem{\textbf{Concentrations:} Enterprise Backend Systems and Java Application Development}
+        \resumeItem{\textbf{CGPA:} 3.1/4.0}
+        \resumeItem{\textbf{Related Coursework:} Data Structures, Web Programming, Artificial Intelligence, Software Engineering, Fundamentals of Accounting, Psychology, Graph Theory, Design and Analysis of Algorithms, Parallel and Distributed Computing, Software Design and Analysis, Information Security, Information Systems Audit and Control, Blockchain and Cryptocurrency, International Business}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Xpert Digital}{Karachi, Pakistan}
+      {Associate Software Engineer}{Nov 2025 -- Present}
+      
+    \vspace{-6pt}
+      \resumeItemListStart
+        \resumeItem{Developed and maintained backend applications using Core Java, applying object-oriented programming principles and industry best practices}
+    \resumeItem{Designed, implemented, and integrated RESTful APIs with third-party systems to enable secure and reliable data exchange}
+    \resumeItem{Developed and enhanced banking modules including Deposits, Accounts, and Utilities by implementing business logic and transaction workflows}
+    \resumeItem{Worked extensively with relational databases, writing SQL queries, performing data validation, and optimizing database operations}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Techlogix}{Karachi, Pakistan}
+      {Software Development Trainee Engineer}{Sep 2025 -- Nov 2025}
+      \resumeItemListStart
+        \resumeItem{Designed and developed a full-stack web application using Spring Boot (Java) and Knockout.js}
+        \resumeItem{Built responsive user interfaces with HTML and CSS, integrating dynamic data binding in JavaScript}
+        \resumeItem{Enhanced application performance and user interactivity through efficient frontend–backend integration}
+    \resumeItemListEnd
+    \vspace{4pt}
+
+    \resumeSubheading
+      {National University of Computer and Emerging Sciences - FAST}{Karachi, Pakistan}
+      {Student Teaching/Lab Assistant}{Aug 2022 -- Aug 2024}
+      \resumeItemListStart
+        \resumeItem{Assisted in delivering undergraduate programming and lab courses by supporting instructors and mentoring students}
+        \resumeItem{Guided students in coding assignments, debugging, and problem-solving to strengthen core programming concepts}
+        \resumeItem{Mentored students on programming assignments and debugging, and provided technical feedback to improve code quality and learning outcomes}
+      \resumeItemListEnd
+    
+  \resumeSubHeadingListEnd
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C, C++, Java, Python, PHP, JavaScript, HTML, CSS} \\
+     \textbf{Libraries/Frameworks}{: Spring Boot, Spring MVC, Spring Data JPA/Hibernate, Spring Security, Spring Cloud, React, Angular, Bootstrap} \\
+     \textbf{Databases}{: MongoDB, MySQL, PostgreSQL, Oracle, Database Indexing} \\
+     \textbf{Developer Tools}{: IntelliJ IDEA, VS Code, Git, GitHub, Sourcetree, Postman, Linux, SQL Developer, DBeaver, Google Colab, Jupyter} \\
+     \textbf{Build and Test Tools}{: Maven/Gradle, JUnit 5} \\
+     \textbf{Documentation and API}{: OpenAPI 3.0, Swagger UI, API Documentation Standards, Postman Collections} \\
+     \textbf{Core Concepts}{: OOP, Data Structures and Algorithms, Design Patterns, Microservices Architecture, SOLID Principles} \\
+     \textbf{Security and Authentication}{: Spring Security, JWT, CORS Configuration} \\
+    }}
+ \end{itemize}
+
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Help.com (Final Year Project)} $|$ \emph{React, Spring Boot (Java), MySQL, Hibernate, Google Maps API, Maven, VS Code}}{}
+          \resumeItemListStart
+            \resumeItem{Developed a full-stack social welfare platform using React and Spring Boot to manage donations and volunteer coordination}
+            \resumeItem{Implemented secure RESTful APIs with JWT authentication, a relational MySQL database, and Google Maps API for location-based NGO and event discovery}
+          \resumeItemListEnd
+          \vspace{-8pt}
+      \resumeProjectHeading
+          {\textbf{Quiz Master} $|$ \emph{C, C Standard Library, GitHub, VS Code}}{}
+          \resumeItemListStart
+            \resumeItem{Created an interactive C-based quiz game with multi-category questions, lifelines, and high score
+            tracking to enhance user engagement and learning}       
+          \resumeItemListEnd 
+          \vspace{-8pt}
+          \resumeProjectHeading
+          {\textbf{Inventory Management System} $|$ \emph{Spring Boot, Hibernate, MySQL, JavaScript, VS Code, Maven}}{}
+          \resumeItemListStart
+            \resumeItem{Built a retail inventory system using Spring Boot and MySQL, with real-time order tracking, secure
+            user management, and dynamic media file handling}
+          \resumeItemListEnd 
+          \vspace{-8pt}
+          \resumeProjectHeading
+          {\textbf{Learning Management System} $|$ \emph{Java 17, Spring Boot, Spring Security, Hibernate, MySQL, Maven}}{}
+          \resumeItemListStart
+            \resumeItem{Designed a full-stack LMS using a Java/Spring Boot stack (Spring Security, JPA/Hibernate,
+            MySQL) to streamline course delivery, student engagement, and role-based access for
+            educational institutions}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------ACHIEVEMENTS---------------
+\section{Achievements} 
+    \resumeSubHeadingListStart
+ \resumeSubheading{Runner-Up}{2022 -- 2023}
+        {Developers Day Speed Programming Competition} {FAST NUCES}
+ \resumeSubheading{Dean’s List}{June 2025}{Recognized on the Dean’s List for academic excellence (7th Semester GPA: 3.67/4.0)} {FAST NUCES}
+    \resumeSubHeadingListEnd
+
+
+\end{document}
