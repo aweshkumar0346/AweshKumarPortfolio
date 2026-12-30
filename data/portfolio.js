@@ -14,7 +14,7 @@ export const SITE = {
 export const PROFILE = {
   email: "aweshkumar0346@gmail.com",
   phone: "+92 370 1684085",
-  linkedin: "https://www.linkedin.com/in/aweshkumar-05169424b",
+  linkedin: "https://www.linkedin.com/in/awesh-kumar-05169424b",
   github: "https://github.com/aweshkumar0346",
   resume: "/Awesh_Kumar_Resume.pdf", // file in /public — replace it with your latest CV
   photo: "/awesh-kumar.jpg", // file in /public — 720×960 (3:4) works best
@@ -55,7 +55,7 @@ export const STATS = [
   ["3", "Temenos platforms: T24, Infinity, Fabric"],
   ["2+ yrs", "Freelancing on Fiverr"],
   ["2", "Markets served: MENA & EU"],
-  ["4+", "Full-stack projects"],
+  ["4", "Projects designed and built"],
 ];
 
 export const JOBS = [
@@ -97,21 +97,13 @@ export const JOBS = [
     ],
   },
   {
-    title: "Student Lab Assistant — Data Structures",
+    title: "Student Teaching / Lab Assistant",
     org: "FAST NUCES · Karachi",
-    when: "Aug 2024 — Jan 2025",
+    when: "Aug 2022 — Aug 2024",
     points: [
-      "Helped students understand linked lists, trees and core algorithms.",
-      "Guided hands-on coding sessions to build programming and problem-solving skills.",
-    ],
-  },
-  {
-    title: "Teaching Assistant — Programming Fundamentals",
-    org: "FAST NUCES · Karachi",
-    when: "Aug 2023 — Aug 2024",
-    points: [
-      "Mentored students in C: loops, arrays and pointers.",
-      "Ran coding workshops, gave one-on-one support and evaluated assignments.",
+      "Supported instructors in delivering undergraduate programming and lab courses, and mentored students.",
+      "Guided students through coding assignments, debugging and problem-solving to strengthen core programming concepts.",
+      "Gave technical feedback on programming assignments to improve code quality and learning outcomes.",
     ],
   },
 ];
@@ -137,9 +129,9 @@ export const PROJECTS = [
     slug: "lms", name: "Learning Management System", tag: "Full stack", icon: "book", color: "#22B8D8", repo: "",
     desc: "A platform that streamlines course delivery and student engagement, with role-based access for educational institutions.",
     short: "Course delivery with role-based access.",
-    stack: ["Java 17", "Spring Boot", "Spring Security", "Hibernate", "PostgreSQL", "Maven"],
-    highlights: ["Course delivery and student engagement features", "Role-based access control with Spring Security", "Persistence with Spring Data JPA and Hibernate", "PostgreSQL relational data model"],
-    arch: [["Web client", "Course and student views"], ["Spring Boot + Spring Security", "Authentication and role-based access"], ["JPA / Hibernate", "Data access layer"], ["PostgreSQL", "Courses, users and enrolments"]],
+    stack: ["Java 17", "Spring Boot", "Spring Security", "Hibernate", "MySQL", "Maven"],
+    highlights: ["Course delivery and student engagement features", "Role-based access control with Spring Security", "Persistence with Spring Data JPA and Hibernate", "MySQL relational data model"],
+    arch: [["Web client", "Course and student views"], ["Spring Boot + Spring Security", "Authentication and role-based access"], ["JPA / Hibernate", "Data access layer"], ["MySQL", "Courses, users and enrolments"]],
     facts: [["Type", "Personal project"], ["Language", "Java 17"], ["Build", "Maven"]],
   },
   {
@@ -162,7 +154,7 @@ export const PROJECTS = [
   },
 ];
 
-export const FILTERS = ["All", "Spring Boot", "React", "MySQL", "PostgreSQL", "C"];
+export const FILTERS = ["All", "Spring Boot", "React", "MySQL", "C"];
 
 // [group name, colour, items]
 export const SKILLS = [
@@ -170,10 +162,10 @@ export const SKILLS = [
   ["Banking platforms", "#F5B942", ["Temenos Transact (T24)", "Temenos Infinity", "Temenos Fabric", "Oracle OBDX", "Core banking integration"]],
   ["Frontend", "#22B8D8", ["React", "Next.js", "Angular", "JavaScript", "Knockout.js", "JSF", "Thymeleaf", "HTML", "CSS", "Bootstrap"]],
   ["Databases", "#F5B942", ["PostgreSQL", "MySQL", "Oracle", "MongoDB", "Indexing", "Query tuning"]],
-  ["Security & APIs", "#2DD4BF", ["Spring Security", "JWT", "CORS", "REST", "OpenAPI 3.0", "Swagger UI", "Postman"]],
+  ["Security & APIs", "#2DD4BF", ["Spring Security", "JWT", "CORS", "REST", "OpenAPI 3.0", "Swagger UI", "API documentation", "Postman"]],
   ["Testing & DevOps", "#22B8D8", ["JUnit 5", "Mockito", "Docker", "Maven", "Gradle", "Git", "GitHub", "Linux"]],
-  ["Tools", "#2DD4BF", ["IntelliJ IDEA", "VS Code", "DBeaver", "SQL Developer", "Sourcetree", "Jupyter"]],
-  ["Foundations", "#F5B942", ["OOP", "SOLID", "Design patterns", "MVC & MVVM", "DSA", "System design", "Python", "C / C++"]],
+  ["Tools", "#2DD4BF", ["IntelliJ IDEA", "VS Code", "DBeaver", "SQL Developer", "Sourcetree", "Google Colab", "Jupyter"]],
+  ["Foundations", "#F5B942", ["OOP", "SOLID", "Design patterns", "MVC & MVVM", "DSA", "System design", "Python", "PHP", "C / C++"]],
   ["Languages", "#22B8D8", ["English — professional working", "Urdu — full professional"]],
 ];
 
@@ -183,8 +175,8 @@ export const MARQUEE = ["Java", "Spring Boot", "Microservices", "Temenos T24", "
 export const DEGREE = {
   title: "BS Computer Science",
   meta: "FAST NUCES, Karachi — Sep 2021 to Jun 2025",
-  note: "Concentrations in enterprise backend systems and Java application development.",
-  coursework: ["Data structures", "Design & analysis of algorithms", "Object-oriented programming", "Database systems", "Parallel & distributed computing", "Software design & analysis", "Software engineering", "Web programming", "Artificial intelligence", "Information security", "IS audit & control", "Blockchain & cryptocurrency", "Graph theory", "Fundamentals of accounting", "International business"],
+  note: "Concentrations in enterprise backend systems and Java application development. CGPA: 3.1/4.0.",
+  coursework: ["Data structures", "Design & analysis of algorithms", "Object-oriented programming", "Database systems", "Parallel & distributed computing", "Software design & analysis", "Software engineering", "Web programming", "Artificial intelligence", "Information security", "IS audit & control", "Blockchain & cryptocurrency", "Graph theory", "Fundamentals of accounting", "Psychology", "International business"],
 };
 
 export const EARLIER_EDU = [
@@ -199,8 +191,8 @@ export const LANGUAGES = [
 
 // [icon, title, description]
 export const AWARDS = [
-  ["medal", "Dean's List, June 2025", "Academic excellence with a 3.67 semester GPA."],
-  ["trophy", "Runner-up, Speed Programming", "Developers Day 2022–23, FAST NUCES."],
+  ["medal", "Dean's List, June 2025", "Academic excellence, with a 7th semester GPA of 3.67/4.0."],
+  ["trophy", "Runner-up, Speed Programming", "Developers Day Speed Programming Competition 2022–2023, FAST NUCES."],
 ];
 
 // ---------- About page ----------
