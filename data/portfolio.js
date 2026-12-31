@@ -46,6 +46,7 @@ export const API_LINES = [
   [["k", '  "company"'], ["p", ": "], ["s", '"Xpert Digital"'], ["p", ","]],
   [["k", '  "platforms"'], ["p", ": ["], ["s", '"T24"'], ["p", ", "], ["s", '"Infinity"'], ["p", ", "], ["s", '"Fabric"'], ["p", "],"]],
   [["k", '  "stack"'], ["p", ": ["], ["s", '"Java"'], ["p", ", "], ["s", '"Spring Boot"'], ["p", ", "], ["s", '"SQL"'], ["p", "],"]],
+  [["k", '  "ai"'], ["p", ": ["], ["s", '"Python"'], ["p", ", "], ["s", '"scikit-learn"'], ["p", ", "], ["s", '"NLP"'], ["p", "],"]],
   [["k", '  "markets"'], ["p", ": ["], ["s", '"MENA"'], ["p", ", "], ["s", '"Europe"'], ["p", "],"]],
   [["k", '  "openToRemote"'], ["p", ": "], ["s", "true"], ["p", ","]],
   [["k", '  "based"'], ["p", ": "], ["s", '"Karachi, PK"']],

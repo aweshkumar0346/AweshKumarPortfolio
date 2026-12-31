@@ -13,10 +13,10 @@ export default function ApiPanel() {
 
   return (
     <div className="panel" role="img"
-      aria-label="API response: Associate Software Engineer at Xpert Digital, integrating Temenos T24, Infinity and Fabric for a European bank.">
+      aria-label="API response: Associate Software Engineer at Xpert Digital, integrating Temenos T24, Infinity and Fabric for a European bank, with AI projects in Python, scikit-learn and NLP.">
       <div className="panel-head">
         <span className="lights"><i /><i /><i /></span>
-        <span className="verb">GET</span><span>/api/v1/engineers/awesh-kumar</span>
+        <span className="verb">GET</span><span className="path">/api/v1/engineers/awesh-kumar</span>
         <span className="status">● 200 OK</span>
       </div>
       <pre aria-hidden="true">
