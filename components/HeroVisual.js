@@ -36,6 +36,9 @@ export default function HeroVisual() {
         <div className="chip-f chip-b" aria-hidden="true">
           <span className="ic">🏦</span><div>Microservices & Cloud<small>Kafka · Docker</small></div>
         </div>
+        <div className="chip-f chip-c" aria-hidden="true">
+          <span className="ic">🤖</span><div>AI &amp; ML<small>Python · NLP</small></div>
+        </div>
       </div>
       <ApiPanel />
     </div>

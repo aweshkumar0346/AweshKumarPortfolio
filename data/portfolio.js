@@ -7,7 +7,7 @@ export const SITE = {
   name: "Awesh Kumar",
   title: "Awesh Kumar — Software Engineer",
   description:
-    "Awesh Kumar is a Java and Spring Boot software engineer building digital banking systems on Temenos T24, Infinity and Fabric.",
+    "Awesh Kumar is a Java and Spring Boot software engineer building digital banking systems on Temenos T24, Infinity and Fabric, with AI and machine learning projects in Python.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://aweshkumar.vercel.app",
 };
 
@@ -36,6 +36,7 @@ export const ROLES = [
   "Temenos integration engineer",
   "Microservices developer",
   "Full-stack builder",
+  "AI / ML developer",
 ];
 
 // The "API response" window in the hero. [className, text] — k = key, s = string, p = punctuation
@@ -55,7 +56,7 @@ export const STATS = [
   ["3", "Temenos platforms: T24, Infinity, Fabric"],
   ["2+ yrs", "Freelancing on Fiverr"],
   ["2", "Markets served: MENA & EU"],
-  ["4", "Projects designed and built"],
+  ["10", "Projects in Java, full stack and AI"],
 ];
 
 export const JOBS = [
@@ -126,6 +127,15 @@ export const PROJECTS = [
     facts: [["Type", "Final year project"], ["Role", "Full-stack developer"], ["Build", "Maven"]],
   },
   {
+    slug: "credit-scoring", name: "Credit Scoring Model", tag: "Machine learning · Fintech", icon: "chart", color: "#F5B942", feat: true, repo: "",
+    desc: "A credit risk classifier in Python that predicts a customer's credit label from about 8,700 records, comparing four machine learning models side by side.",
+    short: "Four ML models compared for credit risk.",
+    stack: ["Python", "scikit-learn", "pandas", "NumPy", "Matplotlib", "Seaborn"],
+    highlights: ["Data exploration with distributions and a correlation heatmap", "Preprocessing: missing values, categorical encoding and feature scaling", "Logistic regression, decision tree, random forest and gradient boosting", "Evaluation with confusion matrix, classification report and ROC curves"],
+    arch: [["Credit dataset", "About 8,700 customer records"], ["Preprocessing with pandas", "Cleaning, encoding and scaling"], ["scikit-learn models", "Four classifiers trained on the same split"], ["Evaluation", "ROC curves and classification metrics"]],
+    facts: [["Type", "Machine learning project"], ["Language", "Python"], ["Domain", "Credit risk"]],
+  },
+  {
     slug: "lms", name: "Learning Management System", tag: "Full stack", icon: "book", color: "#22B8D8", repo: "",
     desc: "A platform that streamlines course delivery and student engagement, with role-based access for educational institutions.",
     short: "Course delivery with role-based access.",
@@ -144,7 +154,52 @@ export const PROJECTS = [
     facts: [["Type", "Personal project"], ["Domain", "Retail"], ["Build", "Maven"]],
   },
   {
-    slug: "quiz-master", name: "Quiz Master", tag: "Game", icon: "bulb", color: "#2DD4BF", repo: "",
+    slug: "cinema-booking", name: "Cinema Ticket Booking", tag: "Full stack", icon: "ticket", color: "#22B8D8", repo: "https://github.com/aweshkumar0346/Cinema-ticket-Booking_System",
+    desc: "A cinema booking system with a Spring Boot REST API and a React + TypeScript frontend, covering movies, halls, showtimes, seat selection and bookings.",
+    short: "Movies, showtimes and seat booking.",
+    stack: ["Spring Boot", "Spring Security", "JWT", "Hibernate", "MySQL", "React", "TypeScript", "Maven"],
+    highlights: ["Seat selection and ticket booking with booking history", "JWT login with role-based access for users and admins", "Admin tools for movies, halls, showtimes and bookings", "React and TypeScript frontend calling the REST API with Axios"],
+    arch: [["React + TypeScript", "Movies, showtimes, booking and admin screens"], ["Spring Boot REST API", "Controllers and booking logic"], ["Spring Security + JWT", "Authentication and roles"], ["MySQL", "Movies, halls, seats, showtimes and bookings"]],
+    facts: [["Type", "Full-stack project"], ["Backend", "Java, Spring Boot 3"], ["Frontend", "React 19, TypeScript"]],
+  },
+  {
+    slug: "ecommerce-api", name: "E-commerce API", tag: "Java backend", icon: "cart", color: "#2DD4BF", repo: "https://github.com/aweshkumar0346/Spring-Boot-E-commerce-Application",
+    desc: "A Spring Boot backend for an online store that manages products, customers and orders, with JWT security and a layered architecture.",
+    short: "Products, orders and JWT security.",
+    stack: ["Java 17", "Spring Boot", "Spring Security", "JWT", "Hibernate", "PostgreSQL", "Maven"],
+    highlights: ["Layered design: controller, service, repository and entity", "JWT authentication with admin and customer roles", "Order processing with stock management", "Request validation and transaction management"],
+    arch: [["REST controllers", "Auth, products, orders and users"], ["Service layer", "Business rules and transactions"], ["Spring Data JPA", "Repositories and entities"], ["PostgreSQL", "Users, customers, products and orders"]],
+    facts: [["Type", "Backend project"], ["Language", "Java 17"], ["Build", "Maven"]],
+  },
+  {
+    slug: "disease-prediction", name: "Disease Prediction", tag: "Machine learning", icon: "pulse", color: "#2DD4BF", repo: "https://github.com/aweshkumar0346/CodeAlpha-Project-Diease-Prediction-from-Medical-Data",
+    desc: "A learning project that trains classifiers on a public healthcare dataset of about 55,000 records and exposes the trained model through a Flask API.",
+    short: "Model training, tuning and a Flask API.",
+    stack: ["Python", "scikit-learn", "pandas", "Flask", "Seaborn"],
+    highlights: ["Preprocessing with label encoding and feature scaling", "Random forest and logistic regression classifiers", "Hyperparameter tuning with GridSearchCV", "Trained model saved with joblib and served by a Flask endpoint"],
+    arch: [["Healthcare dataset", "About 55,000 records"], ["Preprocessing", "Encoding and scaling"], ["scikit-learn", "Training and grid search"], ["Flask API", "JSON prediction endpoint"]],
+    facts: [["Type", "Machine learning project"], ["Language", "Python"], ["Purpose", "Learning, not medical use"]],
+  },
+  {
+    slug: "feel-tracker", name: "Feel Tracker", tag: "NLP", icon: "chat", color: "#22B8D8", repo: "https://github.com/aweshkumar0346/Feel-Tracker-Project-in-SE",
+    desc: "A Flask web app I built on my own that analyses the sentiment of typed text or reviews collected from a web page, and charts the result.",
+    short: "Sentiment analysis for text and reviews.",
+    stack: ["Python", "Flask", "VADER", "NLTK", "Beautiful Soup", "Matplotlib"],
+    highlights: ["Positive, neutral and negative scoring with VADER", "Text clean-up and stop-word removal with NLTK", "Review collection from a URL with Beautiful Soup", "Charts of the sentiment results"],
+    arch: [["Web form", "Text or a page URL"], ["Flask", "Routes and request handling"], ["NLTK + VADER", "Text clean-up and sentiment scoring"], ["Matplotlib", "Result charts"]],
+    facts: [["Type", "University project"], ["Role", "Solo developer"], ["Course", "Software engineering"], ["Language", "Python"]],
+  },
+  {
+    slug: "pathfinding", name: "Pathfinding Visualizer", tag: "AI algorithms", icon: "route", color: "#F5B942", repo: "https://github.com/aweshkumar0346/PathFinding_Vizualizer-Project-in-AI",
+    desc: "An interactive visualizer that shows step by step how A*, greedy search and breadth-first search find a path through a grid.",
+    short: "A*, greedy and BFS search, step by step.",
+    stack: ["Python", "Pygame"],
+    highlights: ["A* search with a Manhattan distance heuristic", "Greedy and breadth-first search for comparison", "Custom start point, end point and walls", "Live view of visited tiles and the final path"],
+    arch: [["Pygame interface", "Menu, buttons and grid"], ["Grid module", "Tiles, walls and drawing"], ["Search algorithms", "A*, greedy and BFS"]],
+    facts: [["Type", "University project"], ["Course", "Artificial intelligence"], ["Language", "Python"]],
+  },
+  {
+    slug: "quiz-master", name: "Quiz Master", tag: "Game", icon: "bulb", color: "#2DD4BF", repo: "https://github.com/aweshkumar0346/Quiz-Master-in-C",
     desc: "An interactive quiz game written in C with multi-category questions, lifelines and high-score tracking.",
     short: "A terminal quiz game written in C.",
     stack: ["C", "C standard library"],
@@ -154,23 +209,24 @@ export const PROJECTS = [
   },
 ];
 
-export const FILTERS = ["All", "Spring Boot", "React", "MySQL", "C"];
+export const FILTERS = ["All", "Spring Boot", "Python", "React", "MySQL", "PostgreSQL", "C"];
 
 // [group name, colour, items]
 export const SKILLS = [
   ["Backend", "#2DD4BF", ["Java", "Spring Boot", "Spring MVC", "Spring Data JPA", "Hibernate", "Spring Cloud", "Microservices", "Kafka", "Redis"]],
+  ["AI & machine learning", "#22B8D8", ["Python", "scikit-learn", "pandas", "NumPy", "Sentiment analysis (NLP)", "Classification models", "Search algorithms (A*, BFS)", "NLTK", "Flask", "Matplotlib", "Seaborn", "Jupyter", "Google Colab"]],
   ["Banking platforms", "#F5B942", ["Temenos Transact (T24)", "Temenos Infinity", "Temenos Fabric", "Oracle OBDX", "Core banking integration"]],
   ["Frontend", "#22B8D8", ["React", "Next.js", "Angular", "JavaScript", "Knockout.js", "JSF", "Thymeleaf", "HTML", "CSS", "Bootstrap"]],
   ["Databases", "#F5B942", ["PostgreSQL", "MySQL", "Oracle", "MongoDB", "Indexing", "Query tuning"]],
   ["Security & APIs", "#2DD4BF", ["Spring Security", "JWT", "CORS", "REST", "OpenAPI 3.0", "Swagger UI", "API documentation", "Postman"]],
   ["Testing & DevOps", "#22B8D8", ["JUnit 5", "Mockito", "Docker", "Maven", "Gradle", "Git", "GitHub", "Linux"]],
-  ["Tools", "#2DD4BF", ["IntelliJ IDEA", "VS Code", "DBeaver", "SQL Developer", "Sourcetree", "Google Colab", "Jupyter"]],
-  ["Foundations", "#F5B942", ["OOP", "SOLID", "Design patterns", "MVC & MVVM", "DSA", "System design", "Python", "PHP", "C / C++"]],
+  ["Tools", "#2DD4BF", ["IntelliJ IDEA", "VS Code", "DBeaver", "SQL Developer", "Sourcetree"]],
+  ["Foundations", "#F5B942", ["OOP", "SOLID", "Design patterns", "MVC & MVVM", "DSA", "System design", "PHP", "C / C++"]],
   ["Languages", "#22B8D8", ["English — professional working", "Urdu — full professional"]],
 ];
 
 // Scrolling bar under the menu
-export const MARQUEE = ["Java", "Spring Boot", "Microservices", "Temenos T24", "REST APIs", "Kafka", "Redis", "PostgreSQL", "Spring Security", "Docker", "React", "Next.js", "Oracle", "JWT", "MySQL", "JUnit 5", "Mockito"];
+export const MARQUEE = ["Java", "Spring Boot", "AI", "Microservices", "Machine Learning", "FinTech", "Temenos T24", "Python", "Cloud", "REST APIs", "System Design", "Blockchain & Crypto", "Mentoring", "Kafka", "Redis", "PostgreSQL", "Spring Security", "Docker", "React", "Next.js", "Oracle", "JWT", "MySQL", "JUnit 5", "Mockito"];
 
 export const DEGREE = {
   title: "BS Computer Science",
@@ -198,12 +254,12 @@ export const AWARDS = [
 // ---------- About page ----------
 export const ABOUT = {
   short:
-    "I'm a software engineer in Karachi building the backend of digital banking — Java, Spring Boot and the APIs that keep money moving correctly.",
+    "I'm a software engineer in Karachi building the backend of digital banking — Java, Spring Boot and the APIs that keep money moving correctly — and AI and machine learning projects in Python.",
   paragraphs: [
     "I work as an Associate Software Engineer at Xpert Digital on enterprise banking projects in the Temenos ecosystem: Transact (T24), Infinity and Fabric. Most of my day is Core Java services, REST APIs that connect systems which were never designed to talk to each other, and SQL that has to be right the first time, because it moves real money.",
     "Before that I trained at Techlogix on banking projects built with Oracle Banking Digital Experience, working on both the Spring Boot backend and the Knockout.js frontend. That mix is how I like to work: I understand the screen the customer sees as well as the service behind it.",
     "I studied Computer Science at FAST NUCES Karachi and graduated in 2025 with Dean's List recognition. For two years I was a teaching assistant for Programming Fundamentals in C and a lab assistant for Data Structures, which taught me to explain hard ideas simply — still the most useful skill I have in code reviews. My final year project, Help.com, connected donors and volunteers with NGOs on a map.",
-    "Alongside full-time work I've been freelancing on Fiverr since 2024 and I keep building side projects. I'm most interested in microservices, cloud and fintech, and I follow blockchain and crypto closely.",
+    "Alongside full-time work I've been freelancing on Fiverr since 2024 and I keep building side projects. I also work with AI and machine learning in Python: credit scoring and disease prediction models with scikit-learn, sentiment analysis with NLP, and an A* pathfinding visualizer. I want to bring that into the backend systems I build. I'm also interested in microservices, cloud and fintech, and I follow blockchain and crypto closely.",
   ],
   values: [
     ["Clean, maintainable code", "I'd rather write something the next engineer can read than something clever. Clear names, small classes, and the patterns the team already uses."],
@@ -211,11 +267,11 @@ export const ABOUT = {
     ["Learn the domain first", "A deposit, an account and a utility payment each have rules. Understanding them before coding prevents most bugs."],
     ["Explain it simply", "Two years of teaching taught me that if I can't explain a design in plain words, I don't understand it well enough yet."],
   ],
-  interests: ["Microservices", "Cloud", "FinTech", "Blockchain & crypto", "System design", "Mentoring"],
+  interests: ["Artificial intelligence", "Microservices", "Cloud", "FinTech", "Blockchain & crypto", "System design", "Mentoring"],
   facts: [
     ["Now", "Associate Software Engineer, Xpert Digital"],
     ["Based in", "Karachi, Pakistan"],
-    ["Open to", "Remote roles and freelance work"],
+    ["Open to", "Remote backend and AI roles, freelance work"],
     ["Education", "BS Computer Science, FAST NUCES '25"],
     ["Languages", "English, Urdu"],
   ],

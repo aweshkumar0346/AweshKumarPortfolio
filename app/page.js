@@ -15,7 +15,7 @@ export default function Home() {
             <div className="avail"><span className="dot" />Associate SE at Xpert Digital · Open to remote</div>
             <h1>Awesh<br />Kumar</h1>
             <Typer />
-            <p className="lede">I build secure Java microservices and APIs for digital banking — currently integrating Temenos T24, Infinity and Fabric for a European bank.</p>
+            <p className="lede">I build secure Java microservices and APIs for digital banking, and AI and machine learning projects in Python. Currently integrating Temenos T24, Infinity and Fabric for a European bank.</p>
             <div className="actions">
               <Link className="btn primary" href="/projects">View my work <Icon n="arrow" /></Link>
               <Link className="btn" href="/contact">Get in touch</Link>

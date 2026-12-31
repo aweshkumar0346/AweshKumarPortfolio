@@ -16,7 +16,7 @@ export default function ContactPage() {
           <div>
             <Image className="avatar" src={PROFILE.photo} alt="" width={84} height={84} />
             <h2>Let&apos;s build something reliable.</h2>
-            <p className="sub">Open to remote, backend and full-stack roles, freelance work and interesting fintech problems.</p>
+            <p className="sub">Open to remote backend, full-stack and AI roles, freelance work and interesting fintech problems.</p>
             <p className="mail">{PROFILE.email}</p>
             <CopyEmail email={PROFILE.email} />
             <div className="socials">

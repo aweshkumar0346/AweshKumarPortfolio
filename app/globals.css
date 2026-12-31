@@ -262,7 +262,7 @@ a.card{text-decoration:none;color:inherit}
 .awards .award{margin:0}
 /* ticker in header */
 .top .marquee{padding:.6rem 0;border-block:0;border-top:1px solid rgba(255,255,255,.08);background:rgba(10,20,38,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.top .track{gap:2.2rem;animation-duration:45s}
+.top .track{gap:2.2rem;animation-duration:60s}
 .top .track span{font:600 .95rem/1 var(--display);letter-spacing:.01em;color:var(--hero-muted);display:inline-flex;align-items:center;gap:2.2rem}
 .top .track span::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--hero-gold);opacity:.7}
 .top .track span:nth-child(3n+1){color:var(--hero-teal)}
@@ -296,12 +296,13 @@ a.card{text-decoration:none;color:inherit}
 .chip-f .ic{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;font-size:1.05rem;background:linear-gradient(135deg,var(--hero-teal),var(--hero-gold))}
 .chip-a{top:10%;left:-48px}
 .chip-b{top:54%;right:-40px;animation-delay:-3s}
+.chip-c{top:42%;left:-64px;animation-delay:-1.5s}
 @keyframes float{50%{transform:translateY(-8px)}}
 .visual .panel{position:absolute;left:0;bottom:0;width:min(400px,88%);font-size:.78rem;transform:none;z-index:4;translate:calc(var(--mx)*12px) calc(var(--my)*12px);transition:translate .25s ease-out}
 .visual .panel pre{min-height:0;padding:.9rem 1rem 1rem}
 .visual .panel-head{padding:.7rem .9rem;font-size:.74rem}
 @media (max-width:920px){.visual{max-width:460px;width:100%;margin:1rem auto 0}.photo-ring{margin:0 auto;max-width:360px}}
-@media (max-width:520px){.visual .panel{width:94%;font-size:.72rem}.visual{padding:2.5rem 0 12.5rem}.photo-ring{margin:0 auto;max-width:80%}.chip-a{left:-14px;top:-11%}.chip-b{right:-14px;top:48%}.chip-f{font-size:.8rem;padding:.5rem .75rem .5rem .5rem}.chip-f .ic{width:30px;height:30px}}
+@media (max-width:520px){.visual .panel{width:94%;font-size:.72rem}.visual{padding:2.5rem 0 12.5rem}.photo-ring{margin:0 auto;max-width:80%}.chip-a{left:-30px;top:-14%}.chip-c{left:auto;right:-30px;top:-14%}.chip-b{right:-14px;top:48%}.chip-f{font-size:.8rem;padding:.5rem .75rem .5rem .5rem}.chip-f .ic{width:30px;height:30px}}
 .avatar{display:block;width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid var(--hero-teal);box-shadow:0 0 0 6px rgba(45,212,191,.15);margin-bottom:1.4rem}
 @media (prefers-reduced-motion:reduce){.orbit,.chip-f{animation:none}.photo img,.visual:hover .photo img{transition:none;transform:none}.photo-ring,.plate,.chip-f,.visual .panel{translate:none}}
 
